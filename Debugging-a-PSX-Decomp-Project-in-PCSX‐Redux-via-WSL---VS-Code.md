@@ -1,5 +1,3 @@
-# Debugging a PSX Decomp Project in PCSX-Redux via WSL + VS Code
-
 This guide explains how to:
 
 - Run the **retail disc** in PCSX-Redux  
