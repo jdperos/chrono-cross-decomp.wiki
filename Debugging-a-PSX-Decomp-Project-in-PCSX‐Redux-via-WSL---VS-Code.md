@@ -87,7 +87,7 @@ Then:
 
 ---
 
-# Splat Configuration (Critical)
+# Splat Configuration
 
 Your final ELF must preserve debug sections.
 
@@ -112,7 +112,7 @@ options:
     - .shstrtab
 ```
 
-⚠️ Do NOT disable `ld_discard_section` globally unless you want your binary to stop matching.
+Do NOT disable `ld_discard_section` globally unless you want your binary to stop matching.
 
 Rebuild:
 
@@ -186,8 +186,6 @@ Prefix with `-exec`:
 -exec bt
 -exec info args
 -exec info locals
--exec p g_CdVolume
--exec x/16wx 0x80092AA8
 ```
 
 ---
@@ -205,10 +203,7 @@ Your linker script is discarding debug sections.
 Fix `ld_sections_allowlist`.
 
 ## Only Registers Visible
-This is expected with:
-- `-O2`
-- Old PSYQ-style toolchain
-- maspsx not preserving variable debug
+This is expected with maspsx not preserving variable debug
 
 Line stepping and function names will still work.
 
